@@ -2,8 +2,7 @@
 * Open nginx config file `/etc/nginx/sites-available/default`
 * Link to a repo 
 
-`
-server {
+    server {
         listen XX;
         server_name --URL HERE--;
 
@@ -19,17 +18,15 @@ server {
                fastcgi_index index.php;
                include fastcgi_params;
         }
-}
-`
+    }
+
 * Link to a proxy
 
-`
-server {
-    listen XX;
-    server_name --URL HERE--;
+    server {
+        listen XX;
+        server_name --URL HERE--;
 
-    location / {
-        proxy_pass --PROXY URL HERE (E.G. http://localhost:3663)--;
-    }   
-}
-`
+        location / {
+            proxy_pass --PROXY URL HERE (E.G. http://localhost:3663)--;
+        }   
+    }
