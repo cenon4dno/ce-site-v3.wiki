@@ -1,8 +1,8 @@
 * Open route53, create a new A record
 * Open nginx config file `/etc/nginx/sites-available/default`
 * Link to a repo 
-
-    server {
+```    
+     server {
         listen XX;
         server_name --URL HERE--;
 
@@ -19,9 +19,9 @@
                include fastcgi_params;
         }
     }
-
+```
 * Link to a proxy
-
+```
     server {
         listen XX;
         server_name --URL HERE--;
@@ -30,3 +30,4 @@
             proxy_pass --PROXY URL HERE (E.G. http://localhost:3663)--;
         }   
     }
+```
