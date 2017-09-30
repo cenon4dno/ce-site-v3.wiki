@@ -1,6 +1,7 @@
 * Open route53, create a new A record
 * Open nginx config file `/etc/nginx/sites-available/default`
 * Link to a repo 
+
 `
 server {
         listen XX;
@@ -21,6 +22,7 @@ server {
 }
 `
 * Link to a proxy
+
 `
 server {
     listen XX;
