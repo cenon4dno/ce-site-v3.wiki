@@ -31,3 +31,4 @@
         }   
     }
 ```
+* Restart nginx service `sudo service nginx restart`
